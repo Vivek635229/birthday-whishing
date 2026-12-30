@@ -1,6 +1,6 @@
 # birthday-whishing
 
-A cinematic, scroll-driven birthday surprise website created for **Monika** (**7 January 2003**) using HTML, CSS, vanilla JavaScript, GSAP ScrollTrigger, HTML5 Canvas image sequences, and a custom stereo MP3 soundtrack.
+A cinematic, scroll-driven birthday surprise website created for **Monika** (**7 January 2006**) using HTML, CSS, vanilla JavaScript, GSAP ScrollTrigger, HTML5 Canvas image sequences, and a custom stereo MP3 soundtrack.
 
 ## Highlights
 
