@@ -1,0 +1,12 @@
+# Local Vercel CLI build/deploy output
+.vercel
+
+# Heavy raw source videos (kept locally; optimized WebP sequences are committed)
+assets/video/
+
+# Node / OS / editor clutter
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp.wav
+*.log

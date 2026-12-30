@@ -1,0 +1,188 @@
+{
+  "generatedAt": "2026-12-30T08:10:13.520Z",
+  "orientation": "portrait-9x16",
+  "pattern": "frame_{index:4}.webp",
+  "startIndex": 1,
+  "desktopBreakpoint": 768,
+  "scenes": {
+    "scene1": {
+      "id": "scene1",
+      "video": "assets/video/video(9 by16)/1.mp4",
+      "duration": 4.011,
+      "sourceResolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "aspectRatio": 0.5625,
+      "sourceFps": 24,
+      "hasAudio": true,
+      "extractFps": 15,
+      "frameCount": 60,
+      "fallback": "assets/images/gift-closed.jpg",
+      "desktop": {
+        "basePath": "assets/frames/scene1/",
+        "width": 720,
+        "height": 1280,
+        "totalMB": 1.82,
+        "avgKB": 31.1
+      },
+      "mobile": {
+        "basePath": "assets/frames-mobile/scene1/",
+        "width": 480,
+        "height": 854,
+        "totalMB": 1.02,
+        "avgKB": 17.4
+      }
+    },
+    "scene2": {
+      "id": "scene2",
+      "video": "assets/video/video(9 by16)/2.mp4",
+      "duration": 8,
+      "sourceResolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "aspectRatio": 0.5625,
+      "sourceFps": 24,
+      "hasAudio": true,
+      "extractFps": 12,
+      "frameCount": 96,
+      "fallback": "assets/images/gift-open.jpg",
+      "desktop": {
+        "basePath": "assets/frames/scene2/",
+        "width": 720,
+        "height": 1280,
+        "totalMB": 2.82,
+        "avgKB": 30.1
+      },
+      "mobile": {
+        "basePath": "assets/frames-mobile/scene2/",
+        "width": 480,
+        "height": 854,
+        "totalMB": 1.71,
+        "avgKB": 18.2
+      }
+    },
+    "scene3": {
+      "id": "scene3",
+      "video": "assets/video/video(9 by16)/3.mp4",
+      "duration": 4.011,
+      "sourceResolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "aspectRatio": 0.5625,
+      "sourceFps": 24,
+      "hasAudio": true,
+      "extractFps": 15,
+      "frameCount": 60,
+      "fallback": "assets/images/hero-cake.jpg",
+      "desktop": {
+        "basePath": "assets/frames/scene3/",
+        "width": 720,
+        "height": 1280,
+        "totalMB": 3.67,
+        "avgKB": 62.7
+      },
+      "mobile": {
+        "basePath": "assets/frames-mobile/scene3/",
+        "width": 480,
+        "height": 854,
+        "totalMB": 2.14,
+        "avgKB": 36.5
+      }
+    },
+    "scene4": {
+      "id": "scene4",
+      "video": "assets/video/video(9 by16)/4.mp4",
+      "duration": 13.014,
+      "sourceResolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "aspectRatio": 0.5625,
+      "sourceFps": 24,
+      "hasAudio": true,
+      "extractFps": 8,
+      "frameCount": 104,
+      "fallback": "assets/images/gift-open.jpg",
+      "desktop": {
+        "basePath": "assets/frames/scene4/",
+        "width": 720,
+        "height": 1280,
+        "totalMB": 4.81,
+        "avgKB": 47.4
+      },
+      "mobile": {
+        "basePath": "assets/frames-mobile/scene4/",
+        "width": 480,
+        "height": 854,
+        "totalMB": 2.5,
+        "avgKB": 24.6
+      }
+    },
+    "scene5": {
+      "id": "scene5",
+      "video": "assets/video/video(9 by16)/5.mp4",
+      "duration": 11.008,
+      "sourceResolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "aspectRatio": 0.5625,
+      "sourceFps": 24,
+      "hasAudio": true,
+      "extractFps": 12,
+      "frameCount": 132,
+      "fallback": "assets/images/wish-cake.jpg",
+      "desktop": {
+        "basePath": "assets/frames/scene5/",
+        "width": 720,
+        "height": 1280,
+        "totalMB": 5.16,
+        "avgKB": 40
+      },
+      "mobile": {
+        "basePath": "assets/frames-mobile/scene5/",
+        "width": 480,
+        "height": 854,
+        "totalMB": 3.17,
+        "avgKB": 24.6
+      }
+    },
+    "scene6": {
+      "id": "scene6",
+      "video": "assets/video/video(9 by16)/6.mp4",
+      "duration": 11.008,
+      "sourceResolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "aspectRatio": 0.5625,
+      "sourceFps": 24,
+      "hasAudio": true,
+      "extractFps": 10,
+      "frameCount": 110,
+      "fallback": "assets/images/closing-heart.jpg",
+      "desktop": {
+        "basePath": "assets/frames/scene6/",
+        "width": 720,
+        "height": 1280,
+        "totalMB": 7.74,
+        "avgKB": 72
+      },
+      "mobile": {
+        "basePath": "assets/frames-mobile/scene6/",
+        "width": 480,
+        "height": 854,
+        "totalMB": 4.65,
+        "avgKB": 43.3
+      }
+    }
+  },
+  "totals": {
+    "desktopFrames": 562,
+    "desktopMB": 26.02,
+    "mobileMB": 15.19
+  }
+}

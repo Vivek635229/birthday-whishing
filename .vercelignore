@@ -1,0 +1,4 @@
+# Exclude unused source videos and extraction scripts from production deploy
+assets/video/
+scripts/
+VIDEO_ANALYSIS.md
